@@ -30,7 +30,11 @@ git clone <URL>
 cd git_handson
 ```
 
-`git_handson` ディレクトリに移動できたら OK です。
+`git_handson` ディレクトリに移動できたら、VSCode でこのディレクトリを開きます。
+
+- VSCode を起動し、「ファイル > フォルダーを開く」からクローンした `git_handson` フォルダーを選ぶ
+
+VSCode 上でファイルやターミナルを使いながら、以降のステップを進めてください。
 
 
 ## STEP 1. 現在の状態を確認する（git status）
