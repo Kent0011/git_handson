@@ -3,7 +3,6 @@
 レベル2では、ローカルでコードを変更し、**2 回コミット**したあと、  
 それらを **`git push` でリモートに送信する**ところまでを体験します。
 
----
 
 ## このレベルでできるようになること
 
@@ -12,14 +11,12 @@
 - 新しい C ファイルを作成してコミットできる
 - 2 つのコミットを含むブランチを **1 回の `git push`** でリモートに送信できる
 
----
 
 ## 前提
 
 - レベル1を完了している（`git clone` 済みで、このリポジトリのディレクトリにいる）
 - `git status` の結果が読める
 
----
 
 ## STEP 1. 作業用ブランチを作成する
 
@@ -38,7 +35,6 @@ git checkout -b feature/alice
 
 `git status` を実行し、`On branch feature/alice` のように表示されていれば切り替え成功です。
 
----
 
 ## STEP 2. 1 回目のコミット: 既存の C ファイルを修正する
 
@@ -76,7 +72,6 @@ git status
 git commit -m "Fix bug in add function"
 ```
 
----
 
 ## STEP 3. 2 回目のコミット: 新しい C ファイルを作成する
 
@@ -124,7 +119,6 @@ git status
 git commit -m "Add practice program for <your-github-username>"
 ```
 
----
 
 ## STEP 4. ブランチをリモートにプッシュする（git push）
 
@@ -140,7 +134,6 @@ git push -u origin feature/<your-github-username>
 
 成功すると、GitHub 上にあなたのブランチが作成されます。
 
----
 
 ## 次のステップ（レベル3へ）
 
